@@ -3,3 +3,6 @@
 
 [Staging Bad Short Link 1](https://www.affirm-stage.com/a/r/just_some_garbage_here)
 * Points to https://www.affirm-stage.com/a/r/just_some_garbage_here
+
+[Staging Test Route To Web](https://www.affirm-stage.com/a/routetoweb)
+* Points to https://www.affirm-stage.com/a/routetoweb
