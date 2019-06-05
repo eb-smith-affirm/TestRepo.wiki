@@ -6,3 +6,7 @@
 
 [Staging Test Route To Web](https://www.affirm-stage.com/a/routetoweb)
 * Points to https://www.affirm-stage.com/a/routetoweb
+
+[Staging Test Offers 1](https://www.affirm-stage.com/a/r/eyJ0cmFja2luZ19kYXRhIjp7fSwicmVkaXJlY3RfdXJsIjoiaHR0cHM6Ly93d3cuYWZmaXJtLXN0YWdlLmNvbS91L3Nob3Avb2ZmZXJzIn0.pnpjIzoulEeHvw8dOvPShwotN1Y)
+* Points to https://www.affirm-stage.com/u/shop/offers
+
