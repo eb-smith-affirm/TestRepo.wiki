@@ -10,3 +10,7 @@
 [Staging Test Offers 1](https://www.affirm-stage.com/a/r/eyJ0cmFja2luZ19kYXRhIjp7fSwicmVkaXJlY3RfdXJsIjoiaHR0cHM6Ly93d3cuYWZmaXJtLXN0YWdlLmNvbS91L3Nob3Avb2ZmZXJzIn0.pnpjIzoulEeHvw8dOvPShwotN1Y)
 * Points to https://www.affirm-stage.com/u/shop/offers
 
+[Debug Loan Details: Loan Due](https://affirm-stage.com/a/debug/loan_details/DUE)
+* Is https://affirm-stage.com/a/debug/loan_details/DUE
+
+
