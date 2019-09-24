@@ -11,6 +11,6 @@
 * Points to https://www.affirm-stage.com/u/shop/offers
 
 [Debug Loan Details: Loan Due](https://affirm-stage.com/a/debug/loan_details/DUE)
-* Is https://affirm-stage.com/a/debug/loan_details/DUE
+* Is https://affirm-stage.com/a/loan_details/DUE
 
 
