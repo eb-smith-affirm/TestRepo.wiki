@@ -13,4 +13,6 @@
 [Loan Details: Loan Due](https://affirm-stage.com/a/loan_details/DUE)
 * Is https://affirm-stage.com/a/loan_details/DUE
 
-
+### Shop Deep Links
+[All Offers Page](https://affirm-stage.com/a/shop/offers)
+* Is https://affirm-stage.com/a/shop/offers
