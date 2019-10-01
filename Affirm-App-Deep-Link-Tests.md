@@ -13,6 +13,9 @@
 [Loan Details: Loan Due](https://affirm-stage.com/a/loan_details/DUE)
 * Is https://affirm-stage.com/a/loan_details/DUE
 
+[Loan Details: Invalid Loan ID](https://affirm-stage.com/a/loan_details/KEEBUHM)
+* Is https://affirm-stage.com/a/loan_details/KEEBUHM
+
 ### Shop Deep Links
 [All Offers Page](https://affirm-stage.com/a/shop/offers)
 * Is https://affirm-stage.com/a/shop/offers
