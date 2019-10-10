@@ -22,3 +22,6 @@
 
 [Offer by ARI](https://affirm-stage.com/u/shop/offers/DEEPLINKROUTINGMERCHANT)
 * Is https://affirm-stage.com/u/shop/offers/DEEPLINKROUTINGMERCHANT (Stubbed offline merchant ARI)
+
+[Offer by ARI: Bad ARI](https://affirm-stage.com/u/shop/offers/DOESNTEXIST)
+* Is https://affirm-stage.com/u/shop/offers/DOESNTEXIST
