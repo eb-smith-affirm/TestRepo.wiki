@@ -19,3 +19,6 @@
 ### Shop Deep Links
 [All Offers Page](https://affirm-stage.com/a/shop/offers)
 * Is https://affirm-stage.com/a/shop/offers
+
+[Offer by ARI](https://affirm-stage.com/u/shop/offers/DEEPLINKROUTINGMERCHANT)
+* Is https://affirm-stage.com/u/shop/offers/DEEPLINKROUTINGMERCHANT (Stubbed offline merchant ARI)
