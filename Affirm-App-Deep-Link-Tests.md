@@ -16,7 +16,7 @@
 [Loan Details: Invalid Loan ID](https://affirm-stage.com/a/loan_details/KEEBUHM)
 * Is https://affirm-stage.com/a/loan_details/KEEBUHM
 
-### Shop Deep Links
+# Shop Deep Links
 [All Offers Page](https://affirm-stage.com/a/shop/offers)
 * Is https://affirm-stage.com/a/shop/offers
 
@@ -26,7 +26,7 @@
 [Offer by ARI: Bad ARI](https://affirm-stage.com/u/shop/offers/DOESNTEXIST)
 * Is https://affirm-stage.com/u/shop/offers/DOESNTEXIST
 
-#### Marketplace
+## Marketplace
 
 [Placement by ARI](https://affirm-stage.com/u/shop/placements/marketplace/APLACEMENT)
 * Is (https://affirm-stage.com/u/shop/placements/marketplace/APLACEMENT)
