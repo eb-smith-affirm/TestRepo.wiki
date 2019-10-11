@@ -25,3 +25,8 @@
 
 [Offer by ARI: Bad ARI](https://affirm-stage.com/u/shop/offers/DOESNTEXIST)
 * Is https://affirm-stage.com/u/shop/offers/DOESNTEXIST
+
+#### Marketplace
+
+[Placement by ARI](https://affirm-stage.com/u/shop/placements/marketplace/APLACEMENT)
+* Is (https://affirm-stage.com/u/shop/placements/marketplace/APLACEMENT)
