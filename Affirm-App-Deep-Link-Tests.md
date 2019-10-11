@@ -1,3 +1,4 @@
+# Argus Sample Links
 [Staging Pay Short Link 1](https://www.affirm-stage.com/a/r/eyJ0cmFja2luZ19kYXRhIjp7InRyYWNrIjoiMSJ9LCJyZWRpcmVjdF91cmwiOiJodHRwczovL3NhbmRib3guYWZmaXJtLXN0YWdlLmNvbS9wYXkvWUw5Ti1NRTBXIn0.q2INvWbYv4PoXhpNQhffj56YeHM)
 * Points to https://sandbox.affirm-stage.com/pay/YL9N-ME0W
 
@@ -10,13 +11,14 @@
 [Staging Test Offers 1](https://www.affirm-stage.com/a/r/eyJ0cmFja2luZ19kYXRhIjp7fSwicmVkaXJlY3RfdXJsIjoiaHR0cHM6Ly93d3cuYWZmaXJtLXN0YWdlLmNvbS91L3Nob3Avb2ZmZXJzIn0.pnpjIzoulEeHvw8dOvPShwotN1Y)
 * Points to https://www.affirm-stage.com/u/shop/offers
 
+# Loan Universal Links
 [Loan Details: Loan Due](https://affirm-stage.com/a/loan_details/DUE)
 * Is https://affirm-stage.com/a/loan_details/DUE
 
 [Loan Details: Invalid Loan ID](https://affirm-stage.com/a/loan_details/KEEBUHM)
 * Is https://affirm-stage.com/a/loan_details/KEEBUHM
 
-# Shop Deep Links
+# Shop Universal Links
 [All Offers Page](https://affirm-stage.com/a/shop/offers)
 * Is https://affirm-stage.com/a/shop/offers
 
