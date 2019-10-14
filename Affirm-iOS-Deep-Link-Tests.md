@@ -11,15 +11,19 @@
 [Staging Test Offers 1](https://www.affirm-stage.com/a/r/eyJ0cmFja2luZ19kYXRhIjp7fSwicmVkaXJlY3RfdXJsIjoiaHR0cHM6Ly93d3cuYWZmaXJtLXN0YWdlLmNvbS91L3Nob3Avb2ZmZXJzIn0.pnpjIzoulEeHvw8dOvPShwotN1Y)
 * Points to https://www.affirm-stage.com/u/shop/offers
 
+# Anywhere Universal Links
+[Active VCN Card](https://affirm-stage.com/u/cards/abcdefg)
+* Is https://affirm-stage.com/u/cards/abcdefg
+
 # Loan Universal Links
-[Loan Details: Loan Due](https://affirm-stage.com/a/loan_details/DUE)
+[Loan Details: Loan Due](https://affirm-stage.com/u/loan_details/DUE)
 * Is https://affirm-stage.com/a/loan_details/DUE
 
-[Loan Details: Invalid Loan ID](https://affirm-stage.com/a/loan_details/KEEBUHM)
+[Loan Details: Invalid Loan ID](https://affirm-stage.com/u/loan_details/KEEBUHM)
 * Is https://affirm-stage.com/a/loan_details/KEEBUHM
 
 # Shop Universal Links
-[All Offers Page](https://affirm-stage.com/a/shop/offers)
+[All Offers Page](https://affirm-stage.com/u/shop/offers)
 * Is https://affirm-stage.com/a/shop/offers
 
 [Offer by ARI](https://affirm-stage.com/u/shop/offers/DEEPLINKROUTINGMERCHANT)
