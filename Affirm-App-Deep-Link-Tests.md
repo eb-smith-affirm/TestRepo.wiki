@@ -15,8 +15,8 @@
 [Active VCN Card](https://affirm-stage.com/u/cards/abcdefg)
 * Is https://affirm-stage.com/u/cards/abcdefg
 
-[Expired VCN Card](https://affirm-stage.com/u/cards/expired)
-* Is (https://affirm-stage.com/u/cards/expired)
+[Expired VCN Card](https://affirm-stage.com/u/cards/EXPIRED)
+* Is (https://affirm-stage.com/u/cards/EXPIRED)
 
 # Loan Universal Links
 [Loan Details: Loan Due](https://affirm-stage.com/u/loan_details/DUE)
