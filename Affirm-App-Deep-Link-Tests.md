@@ -19,11 +19,11 @@
 * Is (https://affirm-stage.com/u/cards/EXPIRED)
 
 # Loan Universal Links
-[Loan Details: Loan Due](https://affirm-stage.com/u/loan_details/DUE)
-* Is https://affirm-stage.com/a/loan_details/DUE
+[Loan Details: Loan Due](https://affirm-stage.com/u/loans/DUE)
+* Is https://affirm-stage.com/a/loans/DUE
 
-[Loan Details: Invalid Loan ID](https://affirm-stage.com/u/loan_details/KEEBUHM)
-* Is https://affirm-stage.com/a/loan_details/KEEBUHM
+[Loan Details: Invalid Loan ID](https://affirm-stage.com/u/loans/KEEBUHM)
+* Is https://affirm-stage.com/a/loans/KEEBUHM
 
 # Shop Universal Links
 [All Offers Page](https://affirm-stage.com/u/shop/offers)
